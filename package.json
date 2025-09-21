@@ -2,6 +2,7 @@
   "name": "growth-tracker",
   "version": "0.1.0",
   "private": true,
+  "description": "A visual progress tracking dashboard for habit and goal tracking",
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
